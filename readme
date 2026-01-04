@@ -1,0 +1,31 @@
+# EVISION – EV Charging Station Planning System
+
+EVISION is a machine learning–based project that helps to find the best locations for setting up electric vehicle (EV) charging stations. It predicts EV charging demand and gives clear recommendations for planning EV infrastructure.
+
+---
+
+## Features
+
+- Predicts EV charging demand using Machine Learning  
+- Identifies high-demand areas (hotspots)  
+- Recommends best locations to build EV charging stations  
+- Categorizes locations as High, Medium, or Low demand  
+- Calculates revenue and return on investment (ROI)  
+- Suggests number of chargers and land requirement  
+- Forecasts future EV demand for 1–5 years  
+- Provides all results in one final output
+
+---
+
+## Models Used
+
+- Random Forest Regressor – for demand prediction  
+- K-Means Clustering – for hotspot identification  
+
+---
+
+## How to Run
+
+1. Train the model:
+```bash
+python train_demand_model.py
